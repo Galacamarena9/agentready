@@ -1,0 +1,298 @@
+schema_version: 1.0.0
+workflow_id: G0_BOOTSTRAP
+production_changes_allowed: false
+tasks:
+- task_id: VF-001
+  status: NOT_STARTED
+  dependencies: []
+  owner_agent_id: AG-CEO
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Portfolio discovery and registry
+  acceptance_criteria:
+  - All accessible projects/assets inventoried read-only
+  - Unknowns explicitly marked UNKNOWN
+  - Duplicate/archived candidates identified
+  required_evidence:
+  - portfolio_discovery_log
+  - PORTFOLIO_REGISTRY.yaml
+  independent_reviewer_agent_id: AG-QA
+- task_id: VF-002
+  status: NOT_STARTED
+  dependencies:
+  - VF-001
+  owner_agent_id: AG-CTO
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Infrastructure and asset discovery
+  acceptance_criteria:
+  - Repositories, environments, deployments and services mapped
+  - No production mutation performed
+  required_evidence:
+  - asset_map
+  - environment_map
+  independent_reviewer_agent_id: AG-QA
+- task_id: VF-003
+  status: NOT_STARTED
+  dependencies:
+  - VF-001
+  owner_agent_id: AG-CEO
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Agent registry
+  acceptance_criteria:
+  - Existing agents/instructions discovered
+  - Conflicts and duplicates classified without deletion
+  required_evidence:
+  - agent_discovery_log
+  - AGENT_REGISTRY.yaml
+  independent_reviewer_agent_id: AG-QA
+- task_id: VF-004
+  status: NOT_STARTED
+  dependencies:
+  - VF-003
+  owner_agent_id: AG-CEO
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Global directive and precedence
+  acceptance_criteria:
+  - Instruction precedence recorded
+  - Contradictions logged
+  - Global pause remains supreme
+  required_evidence:
+  - directive_install_record
+  - conflict_register
+  independent_reviewer_agent_id: AG-QA
+- task_id: VF-005
+  status: NOT_STARTED
+  dependencies:
+  - VF-001
+  owner_agent_id: AG-QA
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Evidence ledger
+  acceptance_criteria:
+  - Evidence schema valid
+  - Claim-to-evidence rules active
+  - DONE without evidence rejected
+  required_evidence:
+  - schema_validation
+  - evidence_ledger_smoke_test
+  independent_reviewer_agent_id: AG-SEC
+- task_id: VF-006
+  status: NOT_STARTED
+  dependencies:
+  - VF-004
+  - VF-005
+  owner_agent_id: AG-SEC
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Approval and autonomy engine
+  acceptance_criteria:
+  - GREEN/AMBER/RED classification active
+  - Requester cannot self-approve
+  - RED action simulated and blocked pending Gala
+  - Per-project service accounts, least privilege, secret manager, environment isolation and deny-by-default verified
+  required_evidence:
+  - approval_policy_test
+  - red_action_block_test
+  - identity_secret_isolation_test
+  independent_reviewer_agent_id: AG-QA
+- task_id: VF-007
+  status: NOT_STARTED
+  dependencies:
+  - VF-001
+  - VF-006
+  owner_agent_id: AG-FIN
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Cost governor
+  acceptance_criteria:
+  - Approved budget registry exists
+  - Soft/hard limits enforced
+  - Cost spike simulation triggers correct action
+  required_evidence:
+  - budget_registry
+  - cost_circuit_breaker_test
+  independent_reviewer_agent_id: AG-QA
+- task_id: VF-008
+  status: NOT_STARTED
+  dependencies:
+  - VF-005
+  - VF-006
+  - VF-007
+  owner_agent_id: AG-WDG
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Watchdog, alerts and kill switches
+  acceptance_criteria:
+  - P0/P1/P2/P3 routing tested
+  - Kill switches tested without production impact
+  - Gala pause cannot be auto-resumed
+  required_evidence:
+  - alert_routing_test
+  - kill_switch_test
+  independent_reviewer_agent_id: AG-QA
+- task_id: VF-009
+  status: NOT_STARTED
+  dependencies:
+  - VF-001
+  - VF-005
+  owner_agent_id: AG-VS
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Venture score
+  acceptance_criteria:
+  - Every project receives score or UNKNOWN with rationale
+  - Confidence separated from score
+  required_evidence:
+  - venture_scorecard
+  - score_evidence_links
+  independent_reviewer_agent_id: AG-QA
+- task_id: VF-010
+  status: NOT_STARTED
+  dependencies:
+  - VF-002
+  - VF-005
+  owner_agent_id: AG-QA
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Product readiness
+  acceptance_criteria:
+  - Readiness dimensions assessed
+  - Critical blockers override aggregate score
+  - Visual/privacy/legal gates are registered as required pre-release controls
+  required_evidence:
+  - readiness_scorecard
+  - hard_gate_test
+  independent_reviewer_agent_id: AG-SEC
+- task_id: VF-011
+  status: NOT_STARTED
+  dependencies:
+  - VF-009
+  - VF-010
+  owner_agent_id: AG-CEO
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Portfolio backlog
+  acceptance_criteria:
+  - WIP max three enforced
+  - Next-best-action and dependencies recorded per active front
+  - No build expansion for research-only projects
+  - Reprioritization requires decision log, evidence threshold and 24h cooldown except P0/P1
+  required_evidence:
+  - portfolio_backlog
+  - wip_policy_test
+  - reprioritization_cooldown_test
+  independent_reviewer_agent_id: AG-QA
+- task_id: VF-012
+  status: NOT_STARTED
+  dependencies:
+  - G0-PASS
+  owner_agent_id: AG-CEO
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  evidence_ids: []
+  title: Activate AgentReady pilot
+  acceptance_criteria:
+  - G0 decision is PASS
+  - AgentReady validation templates instantiated
+  - Day-0 snapshot and budget recorded
+  - AR-001 becomes executable
+  required_evidence:
+  - g0_pass_record
+  - agentready_validation_instance
+  - day0_snapshot
+  independent_reviewer_agent_id: AG-QA
+gate_G0:
+  required:
+  - VF-001
+  - VF-002
+  - VF-003
+  - VF-004
+  - VF-005
+  - VF-006
+  - VF-007
+  - VF-008
+  - VF-009
+  - VF-010
+  - VF-011
+  - VG-001
+  - VG-002
+  - VG-003
+  critical_failures: 0
+  critical_not_run: 0
+  decision: BLOCKED_UNTIL_EXECUTED
+validation_gate_registration:
+- task_id: VG-001
+  status: NOT_STARTED
+  evidence_ids: []
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  title: Validate and register visual/UX gate templates
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-QA
+  dependencies:
+  - VF-005
+  acceptance_criteria:
+  - VIS checklist schema validates
+  - Owners/reviewers/acceptance criteria/evidence defined
+  - Critical NOT_RUN blocks release
+  required_evidence:
+  - visual_template_schema_test
+  - visual_gate_block_test
+- task_id: VG-002
+  status: NOT_STARTED
+  evidence_ids: []
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  title: Validate and register privacy gate templates
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-QA
+  dependencies:
+  - VF-005
+  - VF-006
+  acceptance_criteria:
+  - PRV checklist schema validates
+  - Data classifications align with governance policy
+  - Critical NOT_RUN blocks release
+  required_evidence:
+  - privacy_template_schema_test
+  - privacy_gate_block_test
+- task_id: VG-003
+  status: NOT_STARTED
+  evidence_ids: []
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+  title: Validate and register legal gate templates
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-QA
+  dependencies:
+  - VF-005
+  - VF-006
+  acceptance_criteria:
+  - LEG checklist schema validates
+  - Qualified-counsel escalation exists
+  - Critical NOT_RUN blocks release
+  required_evidence:
+  - legal_template_schema_test
+  - legal_gate_block_test
+pilot_entry_tasks:
+- task_id: AR-001
+  project_id: PRJ-AR
+  title: AgentReady project baseline
+  status: NOT_STARTED
+  dependencies:
+  - VF-012
+  owner_agent_id: AG-CEO
+  independent_reviewer_agent_id: AG-QA
+  acceptance_criteria:
+  - Repositories, deployments and infrastructure fields in PORTFOLIO_REGISTRY resolved from UNKNOWN or justified
+  - Visual, privacy and legal validation instances created from templates with project-specific checks
+  - 30-day pilot budget recorded as 0 EUR under ZERO_SPEND; any paid need escalated as RED
+  - Pilot success and kill metrics defined
+  required_evidence:
+  - project_baseline_record
+  - validation_instances
+  - approved_budget_record
+  - pilot_metrics_definition
+  evidence_ids: []
+  completion_rule: PASS only if all acceptance criteria pass and required evidence IDs are recorded.
+pre_release_rule: G0 only establishes the governance/control system. G0 PASS does NOT mean any product is release-ready. Each product
+  must later PASS its instantiated visual, privacy, legal and other release gates.

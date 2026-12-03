@@ -1,0 +1,36 @@
+schema_version: 1.0.0
+applies_to:
+- workflows/G0_BOOTSTRAP.yaml#tasks
+- workflows/G0_BOOTSTRAP.yaml#validation_gate_registration
+- workflows/G0_BOOTSTRAP.yaml#pilot_entry_tasks
+- templates/TASK.yaml
+required_fields:
+- task_id
+- title
+- status
+- dependencies
+- owner_agent_id
+- independent_reviewer_agent_id
+- acceptance_criteria
+- required_evidence
+- evidence_ids
+- completion_rule
+template_only_fields:
+- independent_reviewer_agent_id
+- completion_rule
+enums:
+  status:
+  - NOT_STARTED
+  - IN_PROGRESS
+  - BLOCKED
+  - PASS
+  - FAIL
+  autonomy_level:
+  - UNCLASSIFIED
+  - GREEN
+  - AMBER
+  - RED
+rules:
+- owner_agent_id must differ from independent_reviewer_agent_id
+- PASS requires non-empty evidence_ids
+- agent ids must exist in registries/AGENT_REGISTRY.yaml

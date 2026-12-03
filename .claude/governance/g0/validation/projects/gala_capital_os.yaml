@@ -1,0 +1,204 @@
+schema_version: 1.0.0
+project: GALA CAPITAL OS
+project_id: PRJ-CAP
+status: NOT_RUN
+source_templates:
+- VISUAL_VALIDATION.yaml
+- PRIVACY_VALIDATION.yaml
+- LEGAL_VALIDATION.yaml
+project_specific_focus:
+- Visually separate fact, source, inference, scenario, model output, risk, authorization and execution
+visual_checklist:
+- item: source freshness
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: VISUAL-SPEC-01
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - visual_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+- item: risk presentation
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: VISUAL-SPEC-02
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - visual_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+- item: decision journal
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: VISUAL-SPEC-03
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - visual_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+- item: paper vs real-money mode separation
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: VISUAL-SPEC-04
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - visual_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+privacy_checklist:
+- item: financial/account data classification
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: PRIVACY-SPEC-01
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - privacy_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+- item: restricted execution keys
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: PRIVACY-SPEC-02
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - privacy_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+- item: provider boundaries
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: PRIVACY-SPEC-03
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - privacy_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+- item: retention and audit logs
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: PRIVACY-SPEC-04
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - privacy_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+legal_checklist:
+- item: private-use scope
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: LEGAL-SPEC-01
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - legal_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+- item: financial-services/regulatory perimeter assessment before third-party use
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: LEGAL-SPEC-02
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - legal_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+- item: no real-money execution without explicit approval
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: LEGAL-SPEC-03
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - legal_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+- item: AI transparency and claims
+  status: NOT_RUN
+  evidence_ids: []
+  check_id: LEGAL-SPEC-04
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  acceptance_criteria:
+  - Project-specific condition executed against current implementation.
+  - No unresolved critical gap remains.
+  - Evidence is attached and reproducible.
+  required_evidence:
+  - legal_project_specific_artifact
+  - execution_record
+  completion_rule: PASS only with acceptance criteria met and evidence IDs attached.
+universal_requirements:
+  visual: Apply all VIS-*
+  privacy: Apply all PRV-*
+  legal: Apply all LEG-*
+release_decision: BLOCKED_UNTIL_EXECUTED
+gate_exit_criteria:
+  critical_failures: 0
+  critical_blocked: 0
+  required_not_run: 0
+  evidence_required: true
+  independent_review_required: true

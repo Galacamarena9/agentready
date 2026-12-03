@@ -1,0 +1,50 @@
+project_id: ''
+name: ''
+type: ''
+registry_confidence: LOW
+status: ''
+operating_mode: ''
+priority: ''
+owner_role: project_ceo_UNASSIGNED
+repositories: []
+local_paths: []
+default_branch: UNKNOWN
+deployments: []
+domains: []
+infrastructure:
+  database: UNKNOWN
+  authentication: UNKNOWN
+  billing: UNKNOWN
+  analytics: UNKNOWN
+  error_monitoring: UNKNOWN
+  ci_cd: UNKNOWN
+legal_privacy:
+  jurisdictions: []
+  privacy_notice: UNKNOWN
+  terms: UNKNOWN
+  cookie_consent: UNKNOWN
+  dpia_required: UNKNOWN
+  data_processing_register: UNKNOWN
+  dpa_processors: UNKNOWN
+  retention_schedule: UNKNOWN
+  age_gating: UNKNOWN
+  accessibility_target: WCAG_2_2_AA
+product_quality:
+  visual_design: UNASSESSED
+  interaction_design: UNASSESSED
+  information_architecture: UNASSESSED
+  functionality: UNASSESSED
+  responsive: UNASSESSED
+  accessibility: UNASSESSED
+  content_design: UNASSESSED
+scores:
+  venture_score: UNKNOWN
+  product_readiness_score: UNKNOWN
+  evidence_confidence: LOW
+economics:
+  monthly_cost_eur: UNKNOWN
+  monthly_revenue_eur: UNKNOWN
+  budget_eur: UNAPPROVED
+next_gate: PROJECT_BASELINE
+last_verified: null
+evidence_ids: []

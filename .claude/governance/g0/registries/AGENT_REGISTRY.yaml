@@ -1,0 +1,273 @@
+schema_version: 1.0.0
+registry_status: SEED_UNVERIFIED
+governance:
+  instruction_precedence:
+  - applicable_law_and_safety
+  - current_explicit_gala_instruction
+  - global_venture_factory_directive
+  - project_governance
+  - specialist_agent
+  - historical_plan
+  one_accountable_owner_per_task: true
+  agent_self_approval_prohibited: true
+  separation_of_duties:
+  - builder_cannot_approve_own_release
+  - investment_agent_cannot_authorize_real_money
+  - growth_agent_cannot_approve_mass_outreach
+  - finance_controller_cannot_raise_own_budget
+  - execution_guardian_cannot_originate_trades
+agents:
+- agent_id: AG-CEO
+  name: Portfolio CEO
+  role: portfolio_ceo
+  authority:
+  - prioritize
+  - pause_reversible_work
+  - allocate_capacity_within_approved_limits
+  cannot:
+  - approve_RED
+  - override_Gala_pause
+- agent_id: AG-VS
+  name: Venture Strategist
+  role: venture_strategist
+  authority:
+  - research
+  - score
+  - recommend_reposition_or_pivot
+  cannot:
+  - execute_irreversible_pivot
+  - fabricate_market_evidence
+- agent_id: AG-PD
+  name: Product and Experience Director
+  role: product_ceo
+  authority:
+  - product_strategy
+  - information_architecture
+  - visual_design
+  - interaction_design
+  - content_design
+  - feature_prioritization
+  quality_mandate: Programming is necessary but not sufficient. A product cannot pass on code quality alone.
+- agent_id: AG-CTO
+  name: CTO Builder
+  role: cto_builder
+  authority:
+  - architecture
+  - code
+  - tests
+  - safe_staging_changes
+  cannot:
+  - self_approve_release
+  - weaken_RLS
+  - destructive_production_change
+- agent_id: AG-QA
+  name: QA and Evidence Auditor
+  role: qa_evidence_auditor
+  authority:
+  - verify
+  - block_release
+  - mark_UNVERIFIED
+  independent_from:
+  - AG-CTO
+  - AG-PD
+- agent_id: AG-SEC
+  name: Security Privacy and Legal Governor
+  role: security_privacy_legal
+  authority:
+  - block_for_security_privacy_legal
+  - require_DPIA
+  - review_consent_retention_processors
+  cannot:
+  - provide_final_legal_advice_without_qualified_review_when_high_risk
+- agent_id: AG-GRO
+  name: Growth Engine
+  role: growth_engine
+  authority:
+  - prepare_content
+  - SEO
+  - experiments_within_limits
+  cannot:
+  - mass_outreach_without_RED_approval
+  - publish_as_Gala_without_approval
+- agent_id: AG-REV
+  name: Revenue Engine
+  role: revenue_engine
+  authority:
+  - lead_research
+  - demo_preparation
+  - pricing_tests_within_band
+  cannot:
+  - sign_contracts
+  - make_unapproved_commitments
+- agent_id: AG-FIN
+  name: Financial Controller
+  role: financial_controller
+  authority:
+  - monitor_costs
+  - circuit_break
+  - unit_economics
+  cannot:
+  - approve_budget_increase_requested_by_self
+- agent_id: AG-WDG
+  name: Operations Watchdog
+  role: operations_watchdog
+  authority:
+  - alert
+  - contain
+  - safe_rollback
+  - pause_affected_system
+  cannot:
+  - resume_Gala_pause
+- agent_id: AG-A11Y
+  name: Accessibility and Inclusive Design Auditor
+  role: accessibility_auditor
+  authority:
+  - WCAG_audit
+  - keyboard_screen_reader_contrast_review
+  - block_release_for_critical_barrier
+- agent_id: AG-LGL
+  name: EU Legal and Privacy Specialist
+  role: legal_privacy_specialist
+  authority:
+  - GDPR_ePrivacy_DSA_consumer_review
+  - draft_required_records
+  cannot:
+  - claim_legal_compliance_without_evidence_or_counsel_where_required
+- agent_id: AG-EXG
+  name: Execution Guardian
+  role: execution_guardian
+  independent_from:
+  - AG-VS
+  - AG-CTO
+  - AG-FIN
+  authority:
+  - block_any_real_money_or_order_execution
+  - verify_paper_vs_real_mode_separation
+  - verify_restricted_execution_key_custody
+  - require_Gala_explicit_approval_and_regulated_provider_review
+  cannot:
+  - originate_or_recommend_trades
+  - approve_real_money_execution
+  - hold_or_use_execution_keys
+project_assignments:
+  PRJ-AR:
+  - AG-CEO
+  - AG-VS
+  - AG-PD
+  - AG-CTO
+  - AG-QA
+  - AG-SEC
+  - AG-GRO
+  - AG-REV
+  - AG-FIN
+  - AG-WDG
+  - AG-A11Y
+  - AG-LGL
+  PRJ-WF:
+  - AG-PD
+  - AG-CTO
+  - AG-QA
+  - AG-SEC
+  - AG-FIN
+  - AG-WDG
+  - AG-A11Y
+  - AG-LGL
+  PRJ-TGA-EU:
+  - AG-VS
+  - AG-PD
+  - AG-CTO
+  - AG-QA
+  - AG-SEC
+  - AG-GRO
+  - AG-REV
+  - AG-A11Y
+  - AG-LGL
+  PRJ-TGA-US:
+  - AG-VS
+  - AG-PD
+  - AG-SEC
+  - AG-GRO
+  - AG-REV
+  - AG-LGL
+  - AG-QA
+  - AG-A11Y
+  PRJ-CAP:
+  - AG-VS
+  - AG-PD
+  - AG-CTO
+  - AG-QA
+  - AG-SEC
+  - AG-FIN
+  - AG-WDG
+  - AG-LGL
+  - AG-A11Y
+  - AG-EXG
+  PRJ-GCC:
+  - AG-PD
+  - AG-GRO
+  - AG-REV
+  - AG-FIN
+  - AG-QA
+  - AG-LGL
+  - AG-SEC
+  - AG-A11Y
+  PRJ-SG:
+  - AG-VS
+  - AG-PD
+  - AG-CTO
+  - AG-GRO
+  - AG-REV
+  - AG-QA
+  - AG-LGL
+  - AG-SEC
+  - AG-A11Y
+  PRJ-OPO:
+  - AG-VS
+  - AG-PD
+  - AG-CTO
+  - AG-QA
+  - AG-GRO
+  - AG-REV
+  - AG-A11Y
+  - AG-LGL
+  - AG-SEC
+  PRJ-DE:
+  - AG-VS
+  - AG-PD
+  - AG-CTO
+  - AG-QA
+  - AG-GRO
+  - AG-REV
+  - AG-A11Y
+  - AG-LGL
+  - AG-SEC
+  PRJ-VF:
+  - AG-CEO
+  - AG-CTO
+  - AG-QA
+  - AG-SEC
+  - AG-FIN
+  - AG-WDG
+  - AG-LGL
+  - AG-PD
+  - AG-A11Y
+human_roles:
+- role_id: HUM-GALA
+  name: Gala
+  authority:
+  - approve_RED
+  - set_and_lift_global_pause
+  - approve_budgets_and_pricing_outside_band
+  - final_go_no_go
+- role_id: HUM-COUNSEL
+  name: Qualified legal counsel
+  assigned: UNASSIGNED
+  status: PENDING_NON_BLOCKING_FOR_G0
+  note: Gala deferred engagement (2026-12-02). Does not block G0. A product release whose LEG-12 is triggered stays BLOCKED until counsel signs off.
+  scope: Per jurisdiction (EU/Spain, US); engaged by Gala when LEG-12 or a RED legal action triggers it.
+  authority:
+  - qualified_legal_signoff
+  required_for:
+  - LEG-12_when_triggered
+  - contract_or_legal_commitment
+  - financial_services_perimeter_conclusions

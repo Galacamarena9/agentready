@@ -1,0 +1,65 @@
+schema_version: 1.0.0
+status: SUPERSEDED_DO_NOT_VERIFY
+superseded_by: MANIFEST_G0_V2.yaml
+note: Historical record only. Hashes below reflect earlier file versions and are expected to differ.
+files:
+- path: MANIFEST.yaml
+  sha256: 2e85fa0d02c29ca74a9432c327dbc3c5dec33e1256c6f906f8f2e5973b6171e7
+- path: evidence/EVIDENCE_SCHEMA.yaml
+  sha256: 3d0421853a949413264d2aa551e76da3f96d39e6fe8e9032b90d6b48cf93cad5
+- path: governance/ALERT_POLICY.yaml
+  sha256: 2f95dcf4c3e45efc34c10fd66684122a4cd5cf13eab0e916016fc64dac9cede1
+- path: governance/APPROVAL_POLICY.yaml
+  sha256: f6580f5c4d04aae232b1bccd4d5e9bf44d7406d0079b63ea1d25ace4dfaf5822
+- path: governance/DATA_CLASSIFICATION.yaml
+  sha256: aca6148bd5067259f227670666b347e75a68d4a3033f10b9d28339c781f27bb5
+- path: governance/QUALITY_AND_RELEASE_GATES.yaml
+  sha256: 567adac1a79239b617796eac19a13fe3f0174fb12f277fd0ee9823d59578e09d
+- path: governance/RISK_REVIEW.yaml
+  sha256: 8bf7cd387bad1a76017ef7603b254c108363280a8c3cebd0bf6b8fe76e7b073e
+- path: registries/AGENT_REGISTRY.yaml
+  sha256: e6064a9839845ca9261ade5a7cf931f56597a8d2e572785b3846d67903adf98e
+- path: registries/PORTFOLIO_REGISTRY.yaml
+  sha256: 3d7bdc9b2e762533da3471185bf29d32fe6d99c9a1af67741e44dc0adf7c05ae
+- path: templates/ALERT.yaml
+  sha256: aec6260ec23baaf25c7febdddd0a7ba8ac3a40b51cd2aae6249190c0fa5c0a38
+- path: templates/APPROVAL.yaml
+  sha256: 519411b42e078f99a2eb7227616dbe9b749bb45747183bb135a6fed7c022760c
+- path: templates/DECISION.yaml
+  sha256: dffd6e398f663f479ae289b919ebbf5cec2cd50c5378c79563ccb8abc34761c9
+- path: templates/EVIDENCE.yaml
+  sha256: 232c2dfa681754f8af2151e4e9b73ed91707f8273cdfa61f678d889441364e47
+- path: templates/LEGAL_VALIDATION.yaml
+  sha256: 45ecaea45a8350a3030757527b58dbadeb47e72bde58ae7fa02f46a891e78ad2
+- path: templates/PRIVACY_VALIDATION.yaml
+  sha256: e94b0084bd3cb1c2eedc8a8f5a0067486182b21834d394f60d4755a73fc880c9
+- path: templates/PROJECT.yaml
+  sha256: 14635e3aebc61f6c4ca53b63890229675b4779ad029914dad8d58aff9d91bfc5
+- path: templates/TASK.yaml
+  sha256: 77c993d29264cef20a3d83e830fb52ed42ef76e0861b877f98bc9faa945a1443
+- path: templates/VISUAL_VALIDATION.yaml
+  sha256: ec641e2679a834e49ab387d60b78e2ed44c259ded931ee9bb2232d05c291ab20
+- path: validation/PROJECT_VALIDATION_SEQUENCE.yaml
+  sha256: 9f00bd54b597717a378b7d451d1aea2ed7f8a5c1d2c4e05bec99e4fbc919dfca
+- path: validation/projects/agentready.yaml
+  sha256: c337255bac35f032dc2d072f9f06440e05233a92b8902210242cd566af648ddd
+- path: validation/projects/app_aleman.yaml
+  sha256: 049b5a8212d962ef4ab03f18e93c8e8a753ff9abef74f6a383c3e7914fca40b1
+- path: validation/projects/app_oposiciones.yaml
+  sha256: 78346993bd4b257cbfa3a869ebde628aaddd67bd9d6a57ddfcfd90c469096625
+- path: validation/projects/gala_capital_os.yaml
+  sha256: 178bfc415feecec6c5f0a4b2e8f9dda1471d03751cd861b3f99324be2420c8ff
+- path: validation/projects/gala_venture_factory_os.yaml
+  sha256: e4ddda4e09a84be2d25f35724c8aa04a5a021dea449be98d63f501d175fcc89e
+- path: validation/projects/gc_ai_workforce.yaml
+  sha256: 1c73e8351eff12004cead8293c144fa3c7032c400e556c4a8862179e88111eda
+- path: validation/projects/gc_content.yaml
+  sha256: adc02bbc44490e2098b7fdd26fea43bee721152e23f1e6c2cd402252931056e4
+- path: validation/projects/scopeguard.yaml
+  sha256: 79cd9a5ea7302d25991a1979f1f9d5653d2a6ad81696f49b424bc6b038d3cad1
+- path: validation/projects/the_gala_alliance_europe.yaml
+  sha256: 910f07680590a523061b2a1dffedd3073d9c6b67a1ad6d107561f01c1d8a3860
+- path: validation/projects/the_gala_alliance_usa.yaml
+  sha256: 781a320b3f2a1cb887e2b0965b42428ed8f6a27a9e8a0ed4eae1b20bf6672fcd
+- path: workflows/G0_BOOTSTRAP.yaml
+  sha256: 7b1772ca54cae33e7153c54e92232715da7e96068070d8d864f14f0361aabfed

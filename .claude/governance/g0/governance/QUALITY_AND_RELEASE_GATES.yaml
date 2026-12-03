@@ -1,0 +1,70 @@
+schema_version: 1.0.0
+principle: Code quality is one dimension. Release requires excellence across product, design, interaction, functionality,
+  organization, security, legal and privacy.
+dimensions:
+  customer_problem:
+    weight: 12
+    hard_gate: false
+  functionality_end_to_end:
+    weight: 14
+    hard_gate: true
+  visual_design:
+    weight: 8
+    hard_gate: false
+  interaction_design:
+    weight: 10
+    hard_gate: true
+  information_architecture_and_organization:
+    weight: 8
+    hard_gate: true
+  content_and_copy:
+    weight: 5
+    hard_gate: false
+  responsive_and_cross_browser:
+    weight: 5
+    hard_gate: true
+  accessibility_WCAG_2_2_AA:
+    weight: 7
+    hard_gate: true
+  engineering_quality:
+    weight: 10
+    hard_gate: true
+  security:
+    weight: 8
+    hard_gate: true
+  privacy_and_data_governance:
+    weight: 6
+    hard_gate: true
+  legal_and_consumer_compliance:
+    weight: 4
+    hard_gate: true
+  operability_and_support:
+    weight: 3
+    hard_gate: true
+hard_gate_rule: Any critical FAIL, BLOCKED, or required NOT_RUN causes NO_GO regardless of total score.
+design_definition_of_done:
+- clear_hierarchy
+- consistent_design_system
+- mobile_and_desktop_verified
+- empty_loading_error_success_states
+- keyboard_navigation
+- screen_reader_labels
+- contrast_verified
+- no_dead_controls
+- microinteractions_do_not_block_task
+- user_can_complete_core_job_without_instruction
+legal_privacy_definition_of_done:
+- data_map
+- lawful_basis
+- privacy_notice
+- processor_inventory_and_DPA
+- retention_and_deletion
+- data_subject_rights_process
+- cookie_consent_when_required
+- DPIA_assessment
+- age_and_minor_risk_assessment
+- consumer_terms_and_cancellation_when_B2C
+- international_transfer_assessment
+- security_measures
+- incident_response
+minimum_release_score: 85

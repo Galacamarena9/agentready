@@ -1,0 +1,22 @@
+schema_version: 1.0.0
+classes:
+- name: PUBLIC
+  model_use: allowed
+  external_sharing: allowed
+- name: INTERNAL
+  model_use: approved_tenant_only
+  external_sharing: prohibited_without_approval
+- name: CONFIDENTIAL
+  model_use: approved_private_processing_only
+  external_sharing: RED
+- name: SENSITIVE_PERSONAL
+  model_use: minimum_necessary_and_DPIA_review
+  external_sharing: RED
+- name: RESTRICTED
+  examples:
+  - secrets
+  - payment_credentials
+  - production_tokens
+  - real_money_execution_keys
+  model_use: prohibited
+  external_sharing: prohibited

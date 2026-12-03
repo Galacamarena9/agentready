@@ -1,0 +1,58 @@
+schema_version: 1.0.0
+required_fields:
+- evidence_id
+- project_id
+- task_id
+- claim
+- category
+- status
+- level
+- source
+- environment
+- captured_at
+- verified_by
+enums:
+  status:
+  - PASS
+  - FAIL
+  - NOT_RUN
+  - BLOCKED
+  - NOT_APPLICABLE
+  - UNVERIFIED
+  level:
+  - E0_NONE
+  - E1_INDICATIVE
+  - E2_EXECUTED
+  - E3_ENVIRONMENT_VERIFIED
+  - E4_PRODUCTION_OBSERVED
+  - E5_BUSINESS_VERIFIED
+  category:
+  - market
+  - customer
+  - product
+  - visual_design
+  - interaction_design
+  - information_architecture
+  - accessibility
+  - engineering
+  - qa
+  - security
+  - privacy
+  - legal
+  - commercial
+  - finance
+  - operations
+claim_rules:
+  implemented: E1_INDICATIVE
+  tested: E2_EXECUTED
+  works_in_staging: E3_ENVIRONMENT_VERIFIED
+  works_in_production: E4_PRODUCTION_OBSERVED
+  customer_paid: E5_BUSINESS_VERIFIED
+  legally_compliant: qualified_review_plus_evidence
+  accessible: E2_EXECUTED_with_manual_and_automated_checks
+invalidation:
+- missing_artifact
+- expired_evidence
+- environment_mismatch
+- test_not_reproducible
+- self_attestation_without_verification

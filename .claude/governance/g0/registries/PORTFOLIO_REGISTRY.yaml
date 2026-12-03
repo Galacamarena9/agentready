@@ -1,0 +1,544 @@
+schema_version: 1.0.0
+registry_status: SEED_UNVERIFIED
+generated_at: '2026-12-02T10:08:00+01:00'
+critical_notice: Seed inicial basado en instrucciones de Gala. Los datos tecnicos no inspeccionados permanecen UNKNOWN.
+wip_policy:
+  max_strategic_fronts: 3
+  active_fronts:
+  - PRJ-AR
+  - PRJ-WF
+  - PRJ-TGA-EU
+  other_projects_mode: RESEARCH_ONLY_UNTIL_GATE
+  spending_mode: ZERO_SPEND
+  exceptions_confirmed_by_gala:
+    confirmed_at: '2026-12-02'
+    items:
+    - project_id: PRJ-GCC
+      current_mode: DOGFOOD
+      rule: Internal dogfood allowed at 0 EUR; no paid tools, no ad spend, no external productization or build expansion until a WIP slot or Gala exception.
+    - project_id: PRJ-CAP
+      current_mode: FORWARD_VALIDATION
+      rule: Private research and paper mode only at 0 EUR; no real-money execution, no paid data feeds, no third-party use.
+projects:
+- project_id: PRJ-AR
+  name: AgentReady
+  type: b2b_product
+  registry_confidence: LOW
+  status: pilot_candidate
+  operating_mode: PILOT_30D
+  priority: P0
+  owner_role: project_ceo_UNASSIGNED
+  repositories: []
+  local_paths: []
+  default_branch: UNKNOWN
+  deployments: []
+  domains: []
+  infrastructure:
+    database: UNKNOWN
+    authentication: UNKNOWN
+    billing: UNKNOWN
+    analytics: UNKNOWN
+    error_monitoring: UNKNOWN
+    ci_cd: UNKNOWN
+  legal_privacy:
+    jurisdictions:
+    - EU
+    - Spain
+    privacy_notice: UNKNOWN
+    terms: UNKNOWN
+    cookie_consent: UNKNOWN
+    dpia_required: UNKNOWN
+    data_processing_register: UNKNOWN
+    dpa_processors: UNKNOWN
+    retention_schedule: UNKNOWN
+    age_gating: UNKNOWN
+    accessibility_target: WCAG_2_2_AA
+  product_quality:
+    visual_design: UNASSESSED
+    interaction_design: UNASSESSED
+    information_architecture: UNASSESSED
+    functionality: UNASSESSED
+    responsive: UNASSESSED
+    accessibility: UNASSESSED
+    content_design: UNASSESSED
+  scores:
+    venture_score: UNKNOWN
+    product_readiness_score: UNKNOWN
+    evidence_confidence: LOW
+  economics:
+    monthly_cost_eur: UNKNOWN
+    monthly_revenue_eur: UNKNOWN
+    budget_eur: UNAPPROVED
+  next_gate: PROJECT_BASELINE
+  last_verified: null
+  evidence_ids: []
+- project_id: PRJ-WF
+  name: GC AI Workforce
+  type: internal_and_b2b_platform
+  registry_confidence: LOW
+  status: validation
+  operating_mode: VALIDATION
+  priority: P0
+  owner_role: project_ceo_UNASSIGNED
+  repositories: []
+  local_paths: []
+  default_branch: UNKNOWN
+  deployments: []
+  domains: []
+  infrastructure:
+    database: UNKNOWN
+    authentication: UNKNOWN
+    billing: UNKNOWN
+    analytics: UNKNOWN
+    error_monitoring: UNKNOWN
+    ci_cd: UNKNOWN
+  legal_privacy:
+    jurisdictions:
+    - EU
+    - Spain
+    privacy_notice: UNKNOWN
+    terms: UNKNOWN
+    cookie_consent: UNKNOWN
+    dpia_required: UNKNOWN
+    data_processing_register: UNKNOWN
+    dpa_processors: UNKNOWN
+    retention_schedule: UNKNOWN
+    age_gating: UNKNOWN
+    accessibility_target: WCAG_2_2_AA
+  product_quality:
+    visual_design: UNASSESSED
+    interaction_design: UNASSESSED
+    information_architecture: UNASSESSED
+    functionality: UNASSESSED
+    responsive: UNASSESSED
+    accessibility: UNASSESSED
+    content_design: UNASSESSED
+  scores:
+    venture_score: UNKNOWN
+    product_readiness_score: UNKNOWN
+    evidence_confidence: LOW
+  economics:
+    monthly_cost_eur: UNKNOWN
+    monthly_revenue_eur: UNKNOWN
+    budget_eur: UNAPPROVED
+  next_gate: PROJECT_BASELINE
+  last_verified: null
+  evidence_ids: []
+- project_id: PRJ-TGA-EU
+  name: The Gala Alliance Europe
+  type: marketplace_and_professional_os
+  registry_confidence: LOW
+  status: customer_validation
+  operating_mode: CUSTOMER_VALIDATION
+  priority: P1
+  owner_role: project_ceo_UNASSIGNED
+  repositories: []
+  local_paths: []
+  default_branch: UNKNOWN
+  deployments: []
+  domains: []
+  infrastructure:
+    database: UNKNOWN
+    authentication: UNKNOWN
+    billing: UNKNOWN
+    analytics: UNKNOWN
+    error_monitoring: UNKNOWN
+    ci_cd: UNKNOWN
+  legal_privacy:
+    jurisdictions:
+    - EU
+    - Spain
+    privacy_notice: UNKNOWN
+    terms: UNKNOWN
+    cookie_consent: UNKNOWN
+    dpia_required: UNKNOWN
+    data_processing_register: UNKNOWN
+    dpa_processors: UNKNOWN
+    retention_schedule: UNKNOWN
+    age_gating: UNKNOWN
+    accessibility_target: WCAG_2_2_AA
+  product_quality:
+    visual_design: UNASSESSED
+    interaction_design: UNASSESSED
+    information_architecture: UNASSESSED
+    functionality: UNASSESSED
+    responsive: UNASSESSED
+    accessibility: UNASSESSED
+    content_design: UNASSESSED
+  scores:
+    venture_score: UNKNOWN
+    product_readiness_score: UNKNOWN
+    evidence_confidence: LOW
+  economics:
+    monthly_cost_eur: UNKNOWN
+    monthly_revenue_eur: UNKNOWN
+    budget_eur: UNAPPROVED
+  next_gate: PROJECT_BASELINE
+  last_verified: null
+  evidence_ids: []
+- project_id: PRJ-TGA-US
+  name: The Gala Alliance USA
+  type: marketplace_and_recruiting
+  registry_confidence: LOW
+  status: discovery
+  operating_mode: MARKET_DISCOVERY
+  priority: P2
+  owner_role: project_ceo_UNASSIGNED
+  repositories: []
+  local_paths: []
+  default_branch: UNKNOWN
+  deployments: []
+  domains: []
+  infrastructure:
+    database: UNKNOWN
+    authentication: UNKNOWN
+    billing: UNKNOWN
+    analytics: UNKNOWN
+    error_monitoring: UNKNOWN
+    ci_cd: UNKNOWN
+  legal_privacy:
+    jurisdictions:
+    - US
+    - US_STATES_UNKNOWN
+    - EU
+    - Spain
+    privacy_notice: UNKNOWN
+    terms: UNKNOWN
+    cookie_consent: UNKNOWN
+    dpia_required: UNKNOWN
+    data_processing_register: UNKNOWN
+    dpa_processors: UNKNOWN
+    retention_schedule: UNKNOWN
+    age_gating: UNKNOWN
+    accessibility_target: WCAG_2_2_AA
+  product_quality:
+    visual_design: UNASSESSED
+    interaction_design: UNASSESSED
+    information_architecture: UNASSESSED
+    functionality: UNASSESSED
+    responsive: UNASSESSED
+    accessibility: UNASSESSED
+    content_design: UNASSESSED
+  scores:
+    venture_score: UNKNOWN
+    product_readiness_score: UNKNOWN
+    evidence_confidence: LOW
+  economics:
+    monthly_cost_eur: UNKNOWN
+    monthly_revenue_eur: UNKNOWN
+    budget_eur: UNAPPROVED
+  next_gate: PROJECT_BASELINE
+  last_verified: null
+  evidence_ids: []
+- project_id: PRJ-CAP
+  name: GALA CAPITAL OS
+  type: private_investment_intelligence
+  registry_confidence: LOW
+  status: private_build
+  operating_mode: FORWARD_VALIDATION
+  priority: P2
+  owner_role: project_ceo_UNASSIGNED
+  repositories: []
+  local_paths: []
+  default_branch: UNKNOWN
+  deployments: []
+  domains: []
+  infrastructure:
+    database: UNKNOWN
+    authentication: UNKNOWN
+    billing: UNKNOWN
+    analytics: UNKNOWN
+    error_monitoring: UNKNOWN
+    ci_cd: UNKNOWN
+  legal_privacy:
+    jurisdictions:
+    - EU
+    - Spain
+    privacy_notice: UNKNOWN
+    terms: UNKNOWN
+    cookie_consent: UNKNOWN
+    dpia_required: UNKNOWN
+    data_processing_register: UNKNOWN
+    dpa_processors: UNKNOWN
+    retention_schedule: UNKNOWN
+    age_gating: UNKNOWN
+    accessibility_target: WCAG_2_2_AA
+  product_quality:
+    visual_design: UNASSESSED
+    interaction_design: UNASSESSED
+    information_architecture: UNASSESSED
+    functionality: UNASSESSED
+    responsive: UNASSESSED
+    accessibility: UNASSESSED
+    content_design: UNASSESSED
+  scores:
+    venture_score: UNKNOWN
+    product_readiness_score: UNKNOWN
+    evidence_confidence: LOW
+  economics:
+    monthly_cost_eur: UNKNOWN
+    monthly_revenue_eur: UNKNOWN
+    budget_eur: UNAPPROVED
+  next_gate: PROJECT_BASELINE
+  last_verified: null
+  evidence_ids: []
+- project_id: PRJ-GCC
+  name: GC Content
+  type: content_and_revenue_system
+  registry_confidence: LOW
+  status: dogfood_and_productize
+  operating_mode: DOGFOOD
+  priority: P1
+  owner_role: project_ceo_UNASSIGNED
+  repositories: []
+  local_paths: []
+  default_branch: UNKNOWN
+  deployments: []
+  domains: []
+  infrastructure:
+    database: UNKNOWN
+    authentication: UNKNOWN
+    billing: UNKNOWN
+    analytics: UNKNOWN
+    error_monitoring: UNKNOWN
+    ci_cd: UNKNOWN
+  legal_privacy:
+    jurisdictions:
+    - EU
+    - Spain
+    privacy_notice: UNKNOWN
+    terms: UNKNOWN
+    cookie_consent: UNKNOWN
+    dpia_required: UNKNOWN
+    data_processing_register: UNKNOWN
+    dpa_processors: UNKNOWN
+    retention_schedule: UNKNOWN
+    age_gating: UNKNOWN
+    accessibility_target: WCAG_2_2_AA
+  product_quality:
+    visual_design: UNASSESSED
+    interaction_design: UNASSESSED
+    information_architecture: UNASSESSED
+    functionality: UNASSESSED
+    responsive: UNASSESSED
+    accessibility: UNASSESSED
+    content_design: UNASSESSED
+  scores:
+    venture_score: UNKNOWN
+    product_readiness_score: UNKNOWN
+    evidence_confidence: LOW
+  economics:
+    monthly_cost_eur: UNKNOWN
+    monthly_revenue_eur: UNKNOWN
+    budget_eur: UNAPPROVED
+  next_gate: PROJECT_BASELINE
+  last_verified: null
+  evidence_ids: []
+- project_id: PRJ-SG
+  name: ScopeGuard
+  type: b2b_product
+  registry_confidence: LOW
+  status: validate
+  operating_mode: DEMAND_VALIDATION
+  priority: P2
+  owner_role: project_ceo_UNASSIGNED
+  repositories: []
+  local_paths: []
+  default_branch: UNKNOWN
+  deployments: []
+  domains: []
+  infrastructure:
+    database: UNKNOWN
+    authentication: UNKNOWN
+    billing: UNKNOWN
+    analytics: UNKNOWN
+    error_monitoring: UNKNOWN
+    ci_cd: UNKNOWN
+  legal_privacy:
+    jurisdictions:
+    - EU
+    - Spain
+    privacy_notice: UNKNOWN
+    terms: UNKNOWN
+    cookie_consent: UNKNOWN
+    dpia_required: UNKNOWN
+    data_processing_register: UNKNOWN
+    dpa_processors: UNKNOWN
+    retention_schedule: UNKNOWN
+    age_gating: UNKNOWN
+    accessibility_target: WCAG_2_2_AA
+  product_quality:
+    visual_design: UNASSESSED
+    interaction_design: UNASSESSED
+    information_architecture: UNASSESSED
+    functionality: UNASSESSED
+    responsive: UNASSESSED
+    accessibility: UNASSESSED
+    content_design: UNASSESSED
+  scores:
+    venture_score: UNKNOWN
+    product_readiness_score: UNKNOWN
+    evidence_confidence: LOW
+  economics:
+    monthly_cost_eur: UNKNOWN
+    monthly_revenue_eur: UNKNOWN
+    budget_eur: UNAPPROVED
+  next_gate: PROJECT_BASELINE
+  last_verified: null
+  evidence_ids: []
+- project_id: PRJ-OPO
+  name: App Oposiciones
+  type: b2c_edtech
+  registry_confidence: LOW
+  status: reinvention
+  operating_mode: REINVENTION
+  priority: P2
+  owner_role: project_ceo_UNASSIGNED
+  repositories: []
+  local_paths: []
+  default_branch: UNKNOWN
+  deployments: []
+  domains: []
+  infrastructure:
+    database: UNKNOWN
+    authentication: UNKNOWN
+    billing: UNKNOWN
+    analytics: UNKNOWN
+    error_monitoring: UNKNOWN
+    ci_cd: UNKNOWN
+  legal_privacy:
+    jurisdictions:
+    - EU
+    - Spain
+    privacy_notice: UNKNOWN
+    terms: UNKNOWN
+    cookie_consent: UNKNOWN
+    dpia_required: UNKNOWN
+    data_processing_register: UNKNOWN
+    dpa_processors: UNKNOWN
+    retention_schedule: UNKNOWN
+    age_gating: UNKNOWN
+    accessibility_target: WCAG_2_2_AA
+  product_quality:
+    visual_design: UNASSESSED
+    interaction_design: UNASSESSED
+    information_architecture: UNASSESSED
+    functionality: UNASSESSED
+    responsive: UNASSESSED
+    accessibility: UNASSESSED
+    content_design: UNASSESSED
+  scores:
+    venture_score: UNKNOWN
+    product_readiness_score: UNKNOWN
+    evidence_confidence: LOW
+  economics:
+    monthly_cost_eur: UNKNOWN
+    monthly_revenue_eur: UNKNOWN
+    budget_eur: UNAPPROVED
+  next_gate: PROJECT_BASELINE
+  last_verified: null
+  evidence_ids: []
+- project_id: PRJ-DE
+  name: App Aleman
+  type: b2c_edtech
+  registry_confidence: LOW
+  status: reinvention
+  operating_mode: REINVENTION
+  priority: P2
+  owner_role: project_ceo_UNASSIGNED
+  repositories: []
+  local_paths: []
+  default_branch: UNKNOWN
+  deployments: []
+  domains: []
+  infrastructure:
+    database: UNKNOWN
+    authentication: UNKNOWN
+    billing: UNKNOWN
+    analytics: UNKNOWN
+    error_monitoring: UNKNOWN
+    ci_cd: UNKNOWN
+  legal_privacy:
+    jurisdictions:
+    - EU
+    - Spain
+    privacy_notice: UNKNOWN
+    terms: UNKNOWN
+    cookie_consent: UNKNOWN
+    dpia_required: UNKNOWN
+    data_processing_register: UNKNOWN
+    dpa_processors: UNKNOWN
+    retention_schedule: UNKNOWN
+    age_gating: UNKNOWN
+    accessibility_target: WCAG_2_2_AA
+  product_quality:
+    visual_design: UNASSESSED
+    interaction_design: UNASSESSED
+    information_architecture: UNASSESSED
+    functionality: UNASSESSED
+    responsive: UNASSESSED
+    accessibility: UNASSESSED
+    content_design: UNASSESSED
+  scores:
+    venture_score: UNKNOWN
+    product_readiness_score: UNKNOWN
+    evidence_confidence: LOW
+  economics:
+    monthly_cost_eur: UNKNOWN
+    monthly_revenue_eur: UNKNOWN
+    budget_eur: UNAPPROVED
+  next_gate: PROJECT_BASELINE
+  last_verified: null
+  evidence_ids: []
+- project_id: PRJ-VF
+  name: GALA Venture Factory OS
+  type: internal_operating_system
+  registry_confidence: LOW
+  status: bootstrap
+  operating_mode: BOOTSTRAP
+  priority: P0
+  owner_role: portfolio_ceo
+  repositories: []
+  local_paths: []
+  default_branch: UNKNOWN
+  deployments: []
+  domains: []
+  infrastructure:
+    database: UNKNOWN
+    authentication: UNKNOWN
+    billing: UNKNOWN
+    analytics: UNKNOWN
+    error_monitoring: UNKNOWN
+    ci_cd: UNKNOWN
+  legal_privacy:
+    jurisdictions:
+    - EU
+    - Spain
+    privacy_notice: UNKNOWN
+    terms: UNKNOWN
+    cookie_consent: UNKNOWN
+    dpia_required: UNKNOWN
+    data_processing_register: UNKNOWN
+    dpa_processors: UNKNOWN
+    retention_schedule: UNKNOWN
+    age_gating: UNKNOWN
+    accessibility_target: WCAG_2_2_AA
+  product_quality:
+    visual_design: UNASSESSED
+    interaction_design: UNASSESSED
+    information_architecture: UNASSESSED
+    functionality: UNASSESSED
+    responsive: UNASSESSED
+    accessibility: UNASSESSED
+    content_design: UNASSESSED
+  scores:
+    venture_score: UNKNOWN
+    product_readiness_score: UNKNOWN
+    evidence_confidence: LOW
+  economics:
+    monthly_cost_eur: UNKNOWN
+    monthly_revenue_eur: UNKNOWN
+    budget_eur: UNAPPROVED
+  next_gate: G0
+  last_verified: null
+  evidence_ids: []

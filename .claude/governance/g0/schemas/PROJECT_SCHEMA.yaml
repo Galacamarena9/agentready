@@ -1,0 +1,33 @@
+schema_version: 1.0.0
+applies_to:
+- registries/PORTFOLIO_REGISTRY.yaml#projects
+- templates/PROJECT.yaml
+required_fields:
+- project_id
+- name
+- type
+- registry_confidence
+- status
+- operating_mode
+- priority
+- owner_role
+- infrastructure
+- legal_privacy
+- product_quality
+- scores
+- economics
+- next_gate
+- evidence_ids
+enums:
+  registry_confidence:
+  - LOW
+  - MEDIUM
+  - HIGH
+  priority:
+  - P0
+  - P1
+  - P2
+  - P3
+rules:
+- legal_privacy.jurisdictions must list every market the project targets
+- technical fields stay UNKNOWN until verified by read-only discovery

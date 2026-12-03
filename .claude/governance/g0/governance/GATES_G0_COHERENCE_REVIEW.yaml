@@ -1,0 +1,105 @@
+schema_version: 1.0.0
+review: GATES_VS_G0_COHERENCE
+result: PASS_WITH_CORRECTIONS_APPLIED
+corrections:
+- id: C-01
+  issue: Original G0 did not explicitly register or test visual/privacy/legal gate templates.
+  fix: Added VG-001/VG-002/VG-003 as G0 requirements.
+- id: C-02
+  issue: VF-012 previously followed VF-011 directly, which could activate AgentReady before explicit G0 PASS.
+  fix: VF-012 now depends on G0-PASS.
+- id: C-03
+  issue: Original VF dependency chain was unnecessarily serial and did not reflect real prerequisites.
+  fix: Replaced with a logical DAG allowing safe parallel read-only work.
+- id: C-04
+  issue: Universal checklists lacked per-control owner, reviewer, acceptance criteria and exact evidence.
+  fix: Added them to every VIS/PRV/LEG control.
+- id: C-05
+  issue: Project-specific controls were descriptive rather than executable.
+  fix: Added IDs, owner, independent reviewer, acceptance criteria, evidence and completion rule.
+- id: C-06
+  issue: 'Potential ambiguity: G0 PASS could be interpreted as product release readiness.'
+  fix: Added explicit rule that G0 validates governance only; product gates execute afterwards.
+- id: C-07
+  issue: Superseded manifests (MANIFEST.yaml, MANIFEST_VALIDATION.yaml) failed hash verification but shipped as part of the package.
+  fix: Marked SUPERSEDED_DO_NOT_VERIFY with superseded_by MANIFEST_G0_V2.yaml.
+- id: C-08
+  issue: Validation checklists used agents not assigned to the project (AG-SEC, AG-A11Y, AG-PD, AG-QA).
+  fix: Added missing agents to project_assignments for PRJ-DE, PRJ-OPO, PRJ-GCC, PRJ-SG, PRJ-CAP, PRJ-TGA-US and PRJ-VF.
+- id: C-09
+  issue: PRJ-TGA-US jurisdictions listed only EU/Spain, contradicting LEG-10 and its own validation.
+  fix: Added US and US_STATES_UNKNOWN; EU/Spain kept for EU-origin data and operator.
+- id: C-10
+  issue: VG-001/002/003 lacked status, evidence_ids and completion_rule and used a different field naming than VF tasks.
+  fix: Aligned VG schema with VF tasks (dependencies, independent_reviewer_agent_id, status, evidence_ids, completion_rule).
+- id: C-11
+  issue: TASK template defaulted to autonomy_level GREEN, contradicting APPROVAL_POLICY default DENY_IF_UNCLASSIFIED.
+  fix: Default changed to UNCLASSIFIED.
+- id: C-12
+  issue: R-010 required an independent Execution Guardian that did not exist.
+  fix: Added AG-EXG to AGENT_REGISTRY, assigned to PRJ-CAP, with separation of duties.
+- id: C-13
+  issue: R-001 identity/secret isolation had no G0 test.
+  fix: Added acceptance criterion and identity_secret_isolation_test evidence to VF-006.
+- id: C-14
+  issue: R-008 cooldown and decision log were not encoded.
+  fix: Added reprioritization rules to APPROVAL_POLICY and a cooldown test to VF-011.
+- id: C-15
+  issue: R-009 merge review by change class was not encoded.
+  fix: Added merge_review_by_change_class to APPROVAL_POLICY.
+- id: C-16
+  issue: R-011 alert sample minimums were undefined.
+  fix: Added statistical_minimums to ALERT_POLICY as PROPOSED_DEFAULT pending Gala confirmation.
+- id: C-17
+  issue: ALERT template defaulted to P3 (silent).
+  fix: Default UNCLASSIFIED; ALERT_POLICY treats unclassified alerts as P1.
+- id: C-18
+  issue: No schemas existed for tasks, checklists or projects although VG-001/002/003 require schema validation.
+  fix: Added schemas/TASK_SCHEMA.yaml, CHECKLIST_SCHEMA.yaml and PROJECT_SCHEMA.yaml.
+- id: C-19
+  issue: VF-012 referenced AR-001, which was undefined.
+  fix: Defined AR-001 (AgentReady project baseline) under pilot_entry_tasks.
+- id: C-20
+  issue: Project-specific controls had no critical flag.
+  fix: All project-specific controls marked critical true (conservative default).
+- id: C-21
+  issue: Project validations referenced projects by name only.
+  fix: Added project_id to every project validation.
+- id: C-22
+  issue: templates/PROJECT.yaml contained AgentReady values instead of a blank template.
+  fix: Replaced with a neutral template.
+- id: C-23
+  issue: Qualified-counsel escalation had no named role.
+  fix: Added human_roles (HUM-GALA, HUM-COUNSEL) and escalation_to HUM-COUNSEL on LEG-12.
+- id: C-24
+  issue: PRJ-GCC and PRJ-CAP modes conflicted with RESEARCH_ONLY_UNTIL_GATE.
+  fix: Recorded as exceptions_pending_gala_confirmation with proposed limits.
+- id: C-25
+  issue: Gala decided no paid spend (2026-12-02).
+  fix: APPROVAL_POLICY AMBER spending_mode ZERO_SPEND with all EUR limits 0; any paid commitment is RED. PORTFOLIO_REGISTRY and AR-001 aligned.
+- id: C-26
+  issue: Alert statistical minimums were pending confirmation.
+  fix: Accepted by Gala; ALT-COST-001 now fires on any variable cost above 0 EUR.
+- id: C-27
+  issue: PRJ-GCC and PRJ-CAP WIP exceptions were pending.
+  fix: Confirmed by Gala with 0 EUR spend and no real money.
+- id: C-28
+  issue: Qualified counsel unassigned.
+  fix: Marked PENDING_NON_BLOCKING_FOR_G0; LEG-12 still blocks any product release where triggered.
+remaining_risks:
+- severity: HIGH
+  risk: Schemas are syntactically validated but not yet executed against real repositories/infrastructure.
+  action: Keep all operational statuses NOT_RUN until Claude performs bootstrap.
+- severity: HIGH
+  risk: Legal controls cannot replace qualified jurisdiction-specific counsel for high-risk conclusions.
+  action: LEG-12 remains mandatory when triggered.
+- severity: MEDIUM
+  risk: Independent reviewer is still an AI agent in many flows.
+  action: RED actions and material legal/financial decisions retain Gala or qualified-human approval.
+coherence_invariants:
+- G0 validates the factory; project gates validate products.
+- No DONE/PASS without evidence IDs.
+- Critical FAIL/BLOCKED/required NOT_RUN vetoes release.
+- Project-specific checklist augments universal controls.
+- Builder/requester cannot independently approve own high-risk work.
+- VF-012 cannot start before explicit G0 PASS.

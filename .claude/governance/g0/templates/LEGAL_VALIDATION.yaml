@@ -1,0 +1,252 @@
+schema_version: 1.0.0
+validation_type: LEGAL_REGULATORY
+status: NOT_RUN
+owner_agent_id: AG-LGL
+oversight_agent_id: AG-SEC
+notice: This workflow is an evidence and issue-spotting control. High-risk legal conclusions require qualified counsel in the relevant
+  jurisdiction.
+checklist:
+- id: LEG-01
+  item: Identify operator/legal entity, jurisdictions, target users and contracting model
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-01 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - operator_jurisdiction_matrix
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: LEG-02
+  item: Review Terms of Service / contract against actual service
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-02 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - terms_contract_review
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: LEG-03
+  item: Review privacy notice and electronic communications/cookie obligations
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-03 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - privacy_cookie_communications_review
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: LEG-04
+  item: Review price presentation, subscriptions, renewals, cancellation and consumer rights where B2C
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-04 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - consumer_subscription_review
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: LEG-05
+  item: Review IP and licences for code, fonts, images, music, datasets, user uploads and generated material
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-05 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - ip_licence_register
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: LEG-06
+  item: Inventory marketing/product claims and require evidence for material claims
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-06 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - claims_evidence_register
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: LEG-07
+  item: Classify every AI feature under applicable EU AI rules and document transparency/human-oversight requirements
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-07 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - ai_feature_regulatory_register
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: LEG-08
+  item: Check sector-specific regulation and prohibited/restricted use cases
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-08 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - sector_regulation_assessment
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: LEG-09
+  item: Review minors/child-safety obligations where relevant
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-09 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - minor_child_safety_review
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: LEG-10
+  item: Review international market expansion separately; do not reuse EU conclusion for US
+  critical: true
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-10 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - international_market_legal_matrix
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: LEG-11
+  item: Prepare incident/complaint/escalation ownership and evidence retention
+  critical: false
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-11 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - complaint_incident_process
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: LEG-12
+  item: Obtain qualified legal sign-off when risk profile or open issue requires it
+  critical: true
+  escalation_to: HUM-COUNSEL
+  owner_agent_id: AG-LGL
+  independent_reviewer_agent_id: AG-SEC
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control LEG-12 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Applicable jurisdiction/use-case is documented.
+  - Material claims and obligations are backed by evidence or explicitly escalated for qualified legal review.
+  required_evidence:
+  - qualified_counsel_signoff_or_not_required_rationale
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+evidence_required:
+- jurisdiction_matrix
+- terms_review
+- consumer_review
+- IP_licence_register
+- claims_register
+- AI_feature_register
+- sector_specific_review
+- legal_open_issues
+- counsel_signoff_if_required
+result:
+  critical_failures: null
+  required_not_run: null
+  decision: BLOCKED_UNTIL_EXECUTED
+  evidence_ids: []

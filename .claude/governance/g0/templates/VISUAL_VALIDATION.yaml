@@ -1,0 +1,294 @@
+schema_version: 1.0.0
+validation_type: VISUAL_UX
+status: NOT_RUN
+owner_agent_id: AG-PD
+independent_reviewer: AG-A11Y
+gate_rule: Any critical FAIL or required NOT_RUN blocks release.
+viewports:
+- 360
+- 390
+- 430
+- 768
+- 1024
+- 1440
+checklist:
+- id: VIS-01
+  item: Inventory every route, modal, drawer and major component state
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-01 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - route_and_state_inventory
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-02
+  item: Capture desktop and mobile evidence for every critical journey
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-02 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - viewport_screenshot_set
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-03
+  item: Verify visual hierarchy and one clear primary action per decision screen
+  critical: false
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-03 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - hierarchy_review
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-04
+  item: Verify typography, spacing, grid, colour, radius and icon consistency
+  critical: false
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-04 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - design_system_consistency_report
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-05
+  item: Verify empty, loading, error, success, disabled and permission-denied states
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-05 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - state_matrix
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-06
+  item: Verify all visible controls perform their stated action; zero dead controls
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-06 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - control_interaction_test
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-07
+  item: Verify responsive behaviour at required viewports with no clipping/overflow
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-07 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - responsive_test_report
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-08
+  item: Verify keyboard flow, visible focus, labels, contrast and zoom 200 percent
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-08 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - keyboard_focus_contrast_zoom_report
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-09
+  item: Run automated accessibility checks plus manual keyboard/screen-reader review
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-09 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - automated_and_manual_accessibility_report
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-10
+  item: Run screenshot regression against approved baseline
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-10 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - visual_regression_report
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-11
+  item: Verify interactions include acknowledgement, progress, result and recovery
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-11 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - interaction_state_test
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-12
+  item: Verify core job can be completed without external instructions
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-12 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - critical_journey_completion_record
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-13
+  item: Review brand distinctiveness; reject generic template feel where product is customer-facing
+  critical: false
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-13 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - brand_distinctiveness_review
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: VIS-14
+  item: Validate content/copy for clarity, consistency, no placeholders and no unsupported claims
+  critical: true
+  owner_agent_id: AG-PD
+  independent_reviewer_agent_id: AG-A11Y
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control VIS-14 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - All applicable critical routes/states/viewports are covered.
+  - Observed UI behaviour matches the intended user outcome; no dead or misleading interaction remains.
+  required_evidence:
+  - content_copy_audit
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+evidence_required:
+- route_inventory
+- screenshots
+- visual_regression_report
+- axe_or_equivalent_report
+- manual_accessibility_notes
+- interaction_test_results
+- issues_and_resolutions
+result:
+  score: null
+  critical_failures: null
+  required_not_run: null
+  decision: BLOCKED_UNTIL_EXECUTED
+  evidence_ids: []

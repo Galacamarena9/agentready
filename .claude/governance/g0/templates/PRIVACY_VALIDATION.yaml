@@ -1,0 +1,309 @@
+schema_version: 1.0.0
+validation_type: PRIVACY_DATA_GOVERNANCE
+status: NOT_RUN
+owner_agent_id: AG-SEC
+specialist_reviewer: AG-LGL
+gate_rule: No production release with unknown sensitive-data flows, missing lawful-basis assessment, critical access-control failure
+  or unassessed international transfer.
+checklist:
+- id: PRV-01
+  item: Create complete personal-data inventory by field and event
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-01 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - personal_data_inventory
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-02
+  item: Map data flows across frontend, API, database, AI providers, analytics, payment, email and other processors
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-02 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - data_flow_map
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-03
+  item: Classify data PUBLIC/INTERNAL/CONFIDENTIAL/SENSITIVE_PERSONAL/RESTRICTED
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-03 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - data_classification_register
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-04
+  item: Document purpose and lawful-basis assessment for each processing purpose
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-04 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - purpose_lawful_basis_matrix
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-05
+  item: Apply data minimisation and remove unjustified fields/events
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-05 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - data_minimisation_decisions
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-06
+  item: Document processors, DPAs and subprocessor chain
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-06 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - processor_dpa_register
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-07
+  item: Assess international transfers and safeguards where relevant
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-07 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - international_transfer_assessment
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-08
+  item: Define and test retention, deletion and anonymisation
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-08 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - retention_deletion_test
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-09
+  item: Define and test applicable data-subject-rights workflow
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-09 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - data_subject_rights_test
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-10
+  item: Inventory cookies/SDK tracking and implement consent controls where required
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-10 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - cookie_sdk_tracker_inventory
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-11
+  item: Assess DPIA necessity and complete it before risky processing if required
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-11 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - dpia_screening_or_assessment
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-12
+  item: Assess minors/age assurance/guardian flows where relevant
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-12 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - minors_age_assessment
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-13
+  item: Verify AI prompt boundary, minimisation, provider retention/training settings and secret redaction
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-13 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - ai_data_boundary_and_secret_redaction_test
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-14
+  item: Verify tenant/user isolation, least privilege and audit logging where multi-user
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-14 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - isolation_least_privilege_audit_log_test
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+- id: PRV-15
+  item: Align privacy notice with actual implementation
+  critical: true
+  owner_agent_id: AG-SEC
+  independent_reviewer_agent_id: AG-LGL
+  status: NOT_RUN
+  acceptance_criteria:
+  - Control PRV-15 executed against the current project state.
+  - No unresolved critical defect remains for this control.
+  - Result is reproducible from recorded evidence.
+  - Actual implementation and documented data handling are consistent.
+  - Unknown sensitive-data flow is zero for the assessed scope.
+  required_evidence:
+  - privacy_notice_implementation_diff
+  - execution_record
+  - issue_resolution_record_if_failed
+  evidence_ids: []
+  completion_rule: PASS only when all acceptance criteria are met and required evidence IDs exist; NOT_APPLICABLE requires written rationale
+    and reviewer approval.
+evidence_required:
+- data_inventory
+- data_flow_map
+- lawful_basis_matrix
+- processor_register
+- retention_schedule
+- rights_test
+- cookie_tracker_inventory
+- DPIA_assessment
+- AI_data_boundary_review
+- privacy_notice_review
+result:
+  critical_failures: null
+  required_not_run: null
+  decision: BLOCKED_UNTIL_EXECUTED
+  evidence_ids: []
