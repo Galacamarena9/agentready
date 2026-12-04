@@ -1,0 +1,100 @@
+schema_version: 1.0.0
+default: DENY_IF_UNCLASSIFIED
+levels:
+  GREEN:
+    execution: AUTONOMOUS
+    conditions:
+    - reversible
+    - within_approved_scope
+    - no_external_commitment
+    - no_personal_data_expansion
+    - evidence_logged
+    examples:
+    - research
+    - local_code
+    - branch
+    - tests
+    - documentation
+    - staging_preview
+    - design_iteration
+    - accessibility_test
+  AMBER:
+    execution: AUTONOMOUS_WITH_LIMITS
+    spending_mode: ZERO_SPEND
+    spending_mode_set_by: HUM-GALA
+    spending_mode_set_at: '2026-12-02'
+    limits:
+      single_experiment_eur: 0
+      new_software_monthly_eur: 0
+      api_daily_per_project_eur: 0
+      ads_single_experiment_eur: 0
+      ads_monthly_per_project_eur: 0
+      pricing_variation_percent: 20
+    zero_spend_rule: Any action that creates a paid commitment, paid subscription, paid API usage or ad spend is RED (budget_overrun) until Gala lifts ZERO_SPEND. Free tiers allowed only if no payment method is attached and no auto-upgrade is possible.
+    conditions:
+    - preapproved_budget
+    - reversible
+    - automatic_stop_configured
+    - no_sensitive_data
+    - no_contract
+  RED:
+    execution: GALA_EXPLICIT_APPROVAL
+    actions:
+    - first_production_release
+    - destructive_migration
+    - bulk_production_delete
+    - weaken_access_control
+    - domain_or_DNS_change
+    - budget_overrun
+    - contract_or_legal_commitment
+    - publish_as_Gala
+    - mass_outreach
+    - new_sensitive_data_category
+    - material_privacy_change
+    - pricing_outside_band
+    - real_money_investment
+    - delete_project
+    - resume_after_Gala_pause
+segregation_of_duties:
+  requester_cannot_approve: true
+  builder_cannot_release_approve: true
+  finance_request_needs_Gala_if_over_limit: true
+expiry:
+  default_hours: 24
+  production_release_hours: 4
+audit_required: true
+reprioritization:
+  decision_log_required: true
+  material_evidence_threshold: At least one new E2_EXECUTED or higher evidence item that changes venture score, readiness score or a blocker.
+  cooldown_hours: 24
+  cooldown_exempt_severities:
+  - P0
+  - P1
+merge_review_by_change_class:
+  docs_tests_refactor_no_behaviour_change:
+    review: automated_CI
+    merge: AUTONOMOUS_TO_STAGING
+  ui_ux_change:
+    review: AG-PD_plus_AG-A11Y
+    evidence:
+    - viewport_screenshot_set
+    - visual_regression_report
+  data_schema_or_migration:
+    review: AG-QA_independent
+    destructive: RED
+  auth_access_control_or_RLS:
+    review: AG-SEC_independent
+    weakening: RED
+  privacy_or_tracking_change:
+    review: AG-SEC_plus_AG-LGL
+    material: RED
+  legal_copy_terms_or_claims:
+    review: AG-LGL
+    publication: RED_if_contractual
+  payments_or_pricing:
+    review: AG-FIN_plus_AG-QA
+    outside_band: RED
+  production_release:
+    review: AG-QA_release_gate
+    approval: RED
+  rule: CI pass alone never authorises merge for any class other than docs_tests_refactor_no_behaviour_change.

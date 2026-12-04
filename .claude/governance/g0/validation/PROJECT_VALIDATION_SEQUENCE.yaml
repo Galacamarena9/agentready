@@ -1,0 +1,29 @@
+schema_version: 1.0.0
+workflow: PROJECT_VALIDATION_SEQUENCE
+rule: Project-specific checklist augments, never replaces, universal templates.
+sequence:
+- step: 1
+  action: Instantiate visual/privacy/legal templates for the project
+  owner: Portfolio CEO
+- step: 2
+  action: Run visual inventory, interaction, responsive and accessibility validation
+  owner: Product and Experience Director
+- step: 3
+  action: Run privacy/data inventory and flow mapping
+  owner: Security Privacy and Legal Governor
+- step: 4
+  action: Run legal, consumer, IP, AI and sector assessment
+  owner: EU Legal and Privacy Specialist
+- step: 5
+  action: Remediate GREEN changes and re-run failed checks
+  owner: Relevant builder/owner
+- step: 6
+  action: Escalate RED or qualified-counsel issues
+  owner: Portfolio CEO
+- step: 7
+  action: Independent evidence audit; builder cannot verify own gate
+  owner: QA and Evidence Auditor
+- step: 8
+  action: Issue gate decision PASS/FAIL/BLOCKED/NOT_RUN
+  owner: QA and Evidence Auditor
+release_rule: All required project and universal checks PASS or justified NOT_APPLICABLE; zero critical FAIL/BLOCKED/NOT_RUN.

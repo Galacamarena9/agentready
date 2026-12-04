@@ -1,0 +1,35 @@
+schema_version: 1.0.0
+status: SUPERSEDED_DO_NOT_VERIFY
+superseded_by: MANIFEST_G0_V2.yaml
+note: Historical record only. Hashes below reflect earlier file versions and are expected to differ.
+files:
+- path: evidence/EVIDENCE_SCHEMA.yaml
+  sha256: 3d0421853a949413264d2aa551e76da3f96d39e6fe8e9032b90d6b48cf93cad5
+- path: governance/ALERT_POLICY.yaml
+  sha256: 2f95dcf4c3e45efc34c10fd66684122a4cd5cf13eab0e916016fc64dac9cede1
+- path: governance/APPROVAL_POLICY.yaml
+  sha256: f6580f5c4d04aae232b1bccd4d5e9bf44d7406d0079b63ea1d25ace4dfaf5822
+- path: governance/DATA_CLASSIFICATION.yaml
+  sha256: aca6148bd5067259f227670666b347e75a68d4a3033f10b9d28339c781f27bb5
+- path: governance/QUALITY_AND_RELEASE_GATES.yaml
+  sha256: 567adac1a79239b617796eac19a13fe3f0174fb12f277fd0ee9823d59578e09d
+- path: governance/RISK_REVIEW.yaml
+  sha256: 8bf7cd387bad1a76017ef7603b254c108363280a8c3cebd0bf6b8fe76e7b073e
+- path: registries/AGENT_REGISTRY.yaml
+  sha256: e6064a9839845ca9261ade5a7cf931f56597a8d2e572785b3846d67903adf98e
+- path: registries/PORTFOLIO_REGISTRY.yaml
+  sha256: 3d7bdc9b2e762533da3471185bf29d32fe6d99c9a1af67741e44dc0adf7c05ae
+- path: templates/ALERT.yaml
+  sha256: aec6260ec23baaf25c7febdddd0a7ba8ac3a40b51cd2aae6249190c0fa5c0a38
+- path: templates/APPROVAL.yaml
+  sha256: 519411b42e078f99a2eb7227616dbe9b749bb45747183bb135a6fed7c022760c
+- path: templates/DECISION.yaml
+  sha256: dffd6e398f663f479ae289b919ebbf5cec2cd50c5378c79563ccb8abc34761c9
+- path: templates/EVIDENCE.yaml
+  sha256: 232c2dfa681754f8af2151e4e9b73ed91707f8273cdfa61f678d889441364e47
+- path: templates/PROJECT.yaml
+  sha256: 14635e3aebc61f6c4ca53b63890229675b4779ad029914dad8d58aff9d91bfc5
+- path: templates/TASK.yaml
+  sha256: 77c993d29264cef20a3d83e830fb52ed42ef76e0861b877f98bc9faa945a1443
+- path: workflows/G0_BOOTSTRAP.yaml
+  sha256: 7b1772ca54cae33e7153c54e92232715da7e96068070d8d864f14f0361aabfed

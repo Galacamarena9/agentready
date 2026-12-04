@@ -1,0 +1,56 @@
+schema_version: 1.0.0
+overall_assessment: PROMISING_BUT_MUST_NOT_OPERATE_UNCONTROLLED
+contradictions_and_risks:
+- id: R-001
+  severity: CRITICAL
+  issue: Autonomy was described before identity, credentials, sandboxing and least-privilege were defined.
+  correction: Require per-project service accounts, least privilege, secret manager, environment isolation and deny-by-default.
+- id: R-002
+  severity: HIGH
+  issue: Single Portfolio CEO could become a single point of failure and approve its own reasoning.
+  correction: Independent QA, Security/Privacy/Legal and Gala approval for RED actions; requester cannot approve.
+- id: R-003
+  severity: HIGH
+  issue: Previous design overemphasized programming and technical gates versus aesthetics, interaction, information architecture
+    and functions.
+  correction: Added Product and Experience Director, Accessibility Auditor, quality weights and hard UX/IA gates.
+- id: R-004
+  severity: CRITICAL
+  issue: Legal and privacy were too generic for EU and Spain.
+  correction: Added GDPR, ePrivacy/cookies, processor DPAs, DPIA, retention, data rights, consumer terms, minors and international
+    transfers as release evidence. Qualified counsel remains required for high-risk conclusions.
+- id: R-005
+  severity: HIGH
+  issue: A score could mask a critical failure.
+  correction: Hard veto for security, privacy, legal, accessibility blockers and required NOT_RUN.
+- id: R-006
+  severity: HIGH
+  issue: The 30-day pilot assumes external outreach and payment without confirmed lawful basis or approved communication channel.
+  correction: Outreach remains RED where mass or as Gala; legal review and approved templates required.
+- id: R-007
+  severity: HIGH
+  issue: Project registry is based on conversation history, not inspected repositories.
+  correction: All technical fields are UNKNOWN and registry is SEED_UNVERIFIED until read-only discovery.
+- id: R-008
+  severity: MEDIUM
+  issue: Daily autonomous reprioritization can create churn.
+  correction: Require material evidence threshold, decision log and 24-hour cooldown except P0/P1.
+- id: R-009
+  severity: HIGH
+  issue: Automatic merge after CI is insufficient for high-impact UI, legal, privacy or data changes.
+  correction: Require human or independent agent review based on change class; production is RED.
+- id: R-010
+  severity: CRITICAL
+  issue: GALA CAPITAL OS could drift into financial advice or unauthorized real-money execution.
+  correction: Research-only by default, independent Execution Guardian, explicit Gala approval, regulated-provider and legal
+    review before any real transaction.
+- id: R-011
+  severity: MEDIUM
+  issue: Alert thresholds without traffic minimums may create noise or wrong decisions.
+  correction: Require minimum sample sizes and baseline windows for conversion and cost alerts.
+- id: R-012
+  severity: HIGH
+  issue: No explicit data classification existed.
+  correction: Add public, internal, confidential, sensitive-personal and restricted classes before connectors or model processing.
+non_negotiable_release_principle: A product is not ready because the code works. It must also be coherent, attractive, usable,
+  interactive, organized, accessible, legally reviewable, privacy-preserving, secure, observable and commercially operable.

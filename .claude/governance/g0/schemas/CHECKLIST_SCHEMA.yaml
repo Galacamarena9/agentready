@@ -1,0 +1,52 @@
+schema_version: 1.0.0
+applies_to:
+- templates/VISUAL_VALIDATION.yaml#checklist
+- templates/PRIVACY_VALIDATION.yaml#checklist
+- templates/LEGAL_VALIDATION.yaml#checklist
+- validation/projects/*.yaml#visual_checklist,privacy_checklist,legal_checklist
+required_fields:
+  universal_control:
+  - id
+  - item
+  - critical
+  - owner_agent_id
+  - independent_reviewer_agent_id
+  - status
+  - acceptance_criteria
+  - required_evidence
+  - evidence_ids
+  - completion_rule
+  project_specific_control:
+  - check_id
+  - item
+  - critical
+  - owner_agent_id
+  - independent_reviewer_agent_id
+  - status
+  - acceptance_criteria
+  - required_evidence
+  - evidence_ids
+  - completion_rule
+project_validation_required_fields:
+- project
+- project_id
+- status
+- visual_checklist
+- privacy_checklist
+- legal_checklist
+- release_decision
+- gate_exit_criteria
+enums:
+  status:
+  - NOT_RUN
+  - PASS
+  - FAIL
+  - BLOCKED
+  - NOT_APPLICABLE
+  - UNVERIFIED
+rules:
+- owner_agent_id must differ from independent_reviewer_agent_id
+- PASS requires non-empty evidence_ids
+- NOT_APPLICABLE requires written rationale and reviewer approval
+- owner and reviewer must be assigned to the project in AGENT_REGISTRY project_assignments
+- project_id must exist in registries/PORTFOLIO_REGISTRY.yaml
