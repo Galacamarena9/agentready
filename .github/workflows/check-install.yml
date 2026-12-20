@@ -1,0 +1,30 @@
+name: check-install
+
+# Runs the installation check, its self-test and shellcheck on every pull request and on main.
+# Read-only: no secrets, no deploy, credentials not kept after checkout.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-install-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Installation structure
+        run: sh scripts/check_install.sh
+      - name: Self-test of the installation check
+        run: sh scripts/test_check_install.sh
+      - name: shellcheck (preinstalled on ubuntu-latest runners)
+        run: shellcheck --shell=sh scripts/check_install.sh scripts/test_check_install.sh
